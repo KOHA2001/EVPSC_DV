@@ -82,11 +82,11 @@ class polycrystal
         Matrix3d Sig_m_old; //macro stress in last increment
 
         //some parameters for error control and iteration control
-        double SC_err_m = 0.01; //the error limit of Self-consistent compliance or stiffness
+        double SC_err_m = 0.0005; //the error limit of Self-consistent compliance or stiffness
         int SC_iter_m = 50; //the max iteration number of SC
-        double errD_m = 0.003; //error limit between the input macro strain rate and output at each iteration 
-        double errS_m = 0.003; //error limit of the macro stress
-        double err_g_AV = 0.003; //error limit of the average grain stress
+        double errD_m = 0.0005; //error limit between the input macro strain rate and output at each iteration 
+        double errS_m = 0.0005; //error limit of the macro stress
+        double err_g_AV = 0.0005; //error limit of the average grain stress
         
         Matrix3d Sig_in;
         Matrix3d Dij_in;

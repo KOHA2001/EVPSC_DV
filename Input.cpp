@@ -117,7 +117,7 @@ int loadinput(string fname, Procs::Process &Proc)
             if (!loadinp.eof()) //if the file ends, return
             {
                 if (tp.find("duty") != tp.npos){
-                    getline(loadinp, tp); VectorXd electric_coeff = getnum(tp, 13);
+                    getline(loadinp, tp); VectorXd electric_coeff = getnum(tp, 14);
                     duty_ratio_J = electric_coeff(0);
                     Amplitude_J = electric_coeff(1);
                     Frequency = electric_coeff(2);
@@ -127,11 +127,13 @@ int loadinput(string fname, Procs::Process &Proc)
                     tau1 = electric_coeff(6);
                     tau2 = electric_coeff(7);
 //recommanded to not use the following parameters
+//5.15changed added phase-time
                     bvalue = electric_coeff(8);
                     shock_int = electric_coeff(9);
                     shock_fin = electric_coeff(10);
                     flag_emode = electric_coeff(11);
                     K_ew = electric_coeff(12);
+                    phase1 = electric_coeff(13);
                 }
             }
             logger.debug("duty_ratio_J = " + to_string(duty_ratio_J));

@@ -795,9 +795,9 @@ int polycrystal::EVPSC(int istep, double Tincr){
         logger.notice("Error in average grain stress:\t" + std::to_string(err_g));
         logger.notice("Error between stress tensors:\t" + std::to_string(err_stress));
         logger.notice("=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=");
-        bool err_stress_flag = (err_stress <= err_g_AV*1.)||(err_stress*calc_equivalent_value(Sig_m)<0.5);
+        bool err_stress_flag = (err_stress <= err_g_AV*1.)||(err_stress*calc_equivalent_value(Sig_m)<0.1);
         if((errs<errS_m)&&(errd<errD_m)&&(err_g<err_g_AV)&&err_stress_flag) break;
-        if((errs<0.01* errS_m)&&(errd<0.01*errD_m)&&(err_g<0.01* err_g_AV)) break;
+        if((errs<0.002* errS_m)&&(errd<0.002*errD_m)&&(err_g<0.002* err_g_AV)) break;
         if ((i == max_iter) || (break_counter == break_th) )return 1;
     }
 

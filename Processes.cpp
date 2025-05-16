@@ -49,6 +49,8 @@ void Process::get_ISdot(Vector6i Vin){ISdot = Vin;}
 
 void Process::loading(Polycs::polycrystal &pcrys){
     time_acc = 0;
+    deform_acc = 0;
+    time_real = 0;
     temp_atmosphere = temperature_input; //loading temp_init from the txt.in 
     // Temperature is not set, this is the first loading step, free of thermal stress
     if (temperature_ref < 1e-3)  temperature_ref = temperature_input;
@@ -83,13 +85,17 @@ void Process::loading(Polycs::polycrystal &pcrys){
                 }
                 continue;
             }
-            time_acc += current_step * max_timestep;
+            
+            double equi_strain = calc_equivalent_value(pcrys->get_Eps_m());
+            time_acc += current_step * max_timestep; //理论时间流逝
+            time_real+= current_step * max_timestep*exp(equi_strain);//实际上 timeacc指的是真应变，转化为工程应变对应的time需要一个非线性关系。
+
             if (flag_emode == 1){
-                Current_intensity = J_charge_discharge(time_acc, duty_ratio_J, Amplitude_J, Frequency, tau1, tau2);
+                Current_intensity = J_charge_discharge(time_real, duty_ratio_J, Amplitude_J, Frequency, tau1, tau2, phase1);
             }else if(flag_emode == 2){
-                Current_intensity = J_shock_sim(time_acc, deformation_max, deformation_rate, Amplitude_J, shock_int, shock_fin); 
+                Current_intensity = J_shock_sim(time_real, deformation_max, deformation_rate, Amplitude_J, shock_int, shock_fin); 
             }else if (flag_emode == 3){
-                Current_intensity = J_intensity_pulse(time_acc, duty_ratio_J, Amplitude_J, Frequency);
+                Current_intensity = J_intensity_pulse(time_real, duty_ratio_J, Amplitude_J, Frequency);
             }else{
                 success_count = 0;
                 pcrys.restore_status(false);
