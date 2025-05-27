@@ -28,7 +28,7 @@ extern double deformation_max;
 extern double bvalue;
 extern double shock_int;
 extern double shock_fin;
-extern doub1le phase1;
+extern double phase1;
 extern double rss_j;
 extern int flag_emode;
 extern Matrix3d J_tensor;

@@ -165,7 +165,7 @@ double J_real_pulse(double time_acc,double duty_ratio,  double frequency); //rea
 double J_shock_sim(double time_acc, double deformation_max, double deformation_rate,  double amplitude_J ,double percent_init, double percent_final);
 double factor(double amplitude_J, double ref);
 double factor_beta(double amplitude_J, double ref);
-double J_charge_discharge(double time_acc,  double duty_ratio,   double amplitude_A, double frequency,  double tau1, double tau2);
+double J_charge_discharge(double time_acc,  double duty_ratio,   double amplitude_A, double frequency,  double tau1, double tau2, double phase1); // phase1 is the phase offset in seconds
 // Print progress bar
 void update_progress(double progress_f);
 // EVPSC Configuration
