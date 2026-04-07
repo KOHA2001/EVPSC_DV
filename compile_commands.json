@@ -1,0 +1,80 @@
+[
+{
+  "directory": "D:/git_EP/EVPSC_DV",
+  "command": "C:\\Users\\WuKW\\minGW\\mingw64\\bin\\g++.exe  @CMakeFiles/EP_FCC.dir/includes_CXX.rsp -fopenmp -O3 -std=gnu++17 -o CMakeFiles\\EP_FCC.dir\\EVPSC_CPP_intest.cpp.obj -c D:\\git_EP\\EVPSC_DV\\EVPSC_CPP_intest.cpp",
+  "file": "D:/git_EP/EVPSC_DV/EVPSC_CPP_intest.cpp",
+  "output": "CMakeFiles/EP_FCC.dir/EVPSC_CPP_intest.cpp.obj"
+},
+{
+  "directory": "D:/git_EP/EVPSC_DV",
+  "command": "C:\\Users\\WuKW\\minGW\\mingw64\\bin\\g++.exe  @CMakeFiles/EP_FCC.dir/includes_CXX.rsp -fopenmp -O3 -std=gnu++17 -o CMakeFiles\\EP_FCC.dir\\Toolbox.cpp.obj -c D:\\git_EP\\EVPSC_DV\\Toolbox.cpp",
+  "file": "D:/git_EP/EVPSC_DV/Toolbox.cpp",
+  "output": "CMakeFiles/EP_FCC.dir/Toolbox.cpp.obj"
+},
+{
+  "directory": "D:/git_EP/EVPSC_DV",
+  "command": "C:\\Users\\WuKW\\minGW\\mingw64\\bin\\g++.exe  @CMakeFiles/EP_FCC.dir/includes_CXX.rsp -fopenmp -O3 -std=gnu++17 -o CMakeFiles\\EP_FCC.dir\\Input.cpp.obj -c D:\\git_EP\\EVPSC_DV\\Input.cpp",
+  "file": "D:/git_EP/EVPSC_DV/Input.cpp",
+  "output": "CMakeFiles/EP_FCC.dir/Input.cpp.obj"
+},
+{
+  "directory": "D:/git_EP/EVPSC_DV",
+  "command": "C:\\Users\\WuKW\\minGW\\mingw64\\bin\\g++.exe  @CMakeFiles/EP_FCC.dir/includes_CXX.rsp -fopenmp -O3 -std=gnu++17 -o CMakeFiles\\EP_FCC.dir\\Processes.cpp.obj -c D:\\git_EP\\EVPSC_DV\\Processes.cpp",
+  "file": "D:/git_EP/EVPSC_DV/Processes.cpp",
+  "output": "CMakeFiles/EP_FCC.dir/Processes.cpp.obj"
+},
+{
+  "directory": "D:/git_EP/EVPSC_DV",
+  "command": "C:\\Users\\WuKW\\minGW\\mingw64\\bin\\g++.exe  @CMakeFiles/EP_FCC.dir/includes_CXX.rsp -fopenmp -O3 -std=gnu++17 -o CMakeFiles\\EP_FCC.dir\\Polycrystals.cpp.obj -c D:\\git_EP\\EVPSC_DV\\Polycrystals.cpp",
+  "file": "D:/git_EP/EVPSC_DV/Polycrystals.cpp",
+  "output": "CMakeFiles/EP_FCC.dir/Polycrystals.cpp.obj"
+},
+{
+  "directory": "D:/git_EP/EVPSC_DV",
+  "command": "C:\\Users\\WuKW\\minGW\\mingw64\\bin\\g++.exe  @CMakeFiles/EP_FCC.dir/includes_CXX.rsp -fopenmp -O3 -std=gnu++17 -o CMakeFiles\\EP_FCC.dir\\Grains.cpp.obj -c D:\\git_EP\\EVPSC_DV\\Grains.cpp",
+  "file": "D:/git_EP/EVPSC_DV/Grains.cpp",
+  "output": "CMakeFiles/EP_FCC.dir/Grains.cpp.obj"
+},
+{
+  "directory": "D:/git_EP/EVPSC_DV",
+  "command": "C:\\Users\\WuKW\\minGW\\mingw64\\bin\\g++.exe  @CMakeFiles/EP_FCC.dir/includes_CXX.rsp -fopenmp -O3 -std=gnu++17 -o CMakeFiles\\EP_FCC.dir\\PMode.cpp.obj -c D:\\git_EP\\EVPSC_DV\\PMode.cpp",
+  "file": "D:/git_EP/EVPSC_DV/PMode.cpp",
+  "output": "CMakeFiles/EP_FCC.dir/PMode.cpp.obj"
+},
+{
+  "directory": "D:/git_EP/EVPSC_DV",
+  "command": "C:\\Users\\WuKW\\minGW\\mingw64\\bin\\g++.exe  @CMakeFiles/EP_FCC.dir/includes_CXX.rsp -fopenmp -O3 -std=gnu++17 -o CMakeFiles\\EP_FCC.dir\\Slip.cpp.obj -c D:\\git_EP\\EVPSC_DV\\Slip.cpp",
+  "file": "D:/git_EP/EVPSC_DV/Slip.cpp",
+  "output": "CMakeFiles/EP_FCC.dir/Slip.cpp.obj"
+},
+{
+  "directory": "D:/git_EP/EVPSC_DV",
+  "command": "C:\\Users\\WuKW\\minGW\\mingw64\\bin\\g++.exe  @CMakeFiles/EP_FCC.dir/includes_CXX.rsp -fopenmp -O3 -std=gnu++17 -o CMakeFiles\\EP_FCC.dir\\Twin.cpp.obj -c D:\\git_EP\\EVPSC_DV\\Twin.cpp",
+  "file": "D:/git_EP/EVPSC_DV/Twin.cpp",
+  "output": "CMakeFiles/EP_FCC.dir/Twin.cpp.obj"
+},
+{
+  "directory": "D:/git_EP/EVPSC_DV",
+  "command": "C:\\Users\\WuKW\\minGW\\mingw64\\bin\\g++.exe  @CMakeFiles/EP_FCC.dir/includes_CXX.rsp -fopenmp -O3 -std=gnu++17 -o CMakeFiles\\EP_FCC.dir\\TwinG.cpp.obj -c D:\\git_EP\\EVPSC_DV\\TwinG.cpp",
+  "file": "D:/git_EP/EVPSC_DV/TwinG.cpp",
+  "output": "CMakeFiles/EP_FCC.dir/TwinG.cpp.obj"
+},
+{
+  "directory": "D:/git_EP/EVPSC_DV",
+  "command": "C:\\Users\\WuKW\\minGW\\mingw64\\bin\\g++.exe  @CMakeFiles/EP_FCC.dir/includes_CXX.rsp -fopenmp -O3 -std=gnu++17 -o CMakeFiles\\EP_FCC.dir\\disvel.cpp.obj -c D:\\git_EP\\EVPSC_DV\\disvel.cpp",
+  "file": "D:/git_EP/EVPSC_DV/disvel.cpp",
+  "output": "CMakeFiles/EP_FCC.dir/disvel.cpp.obj"
+},
+{
+  "directory": "D:/git_EP/EVPSC_DV",
+  "command": "C:\\Users\\WuKW\\minGW\\mingw64\\bin\\g++.exe  @CMakeFiles/EP_FCC.dir/includes_CXX.rsp -fopenmp -O3 -std=gnu++17 -o CMakeFiles\\EP_FCC.dir\\global.cpp.obj -c D:\\git_EP\\EVPSC_DV\\global.cpp",
+  "file": "D:/git_EP/EVPSC_DV/global.cpp",
+  "output": "CMakeFiles/EP_FCC.dir/global.cpp.obj"
+},
+{
+  "directory": "D:/git_EP/EVPSC_DV",
+  "command": "C:\\Users\\WuKW\\minGW\\mingw64\\bin\\g++.exe  @CMakeFiles/EP_FCC.dir/includes_CXX.rsp -fopenmp -O3 -std=gnu++17 -o CMakeFiles\\EP_FCC.dir\\Output.cpp.obj -c D:\\git_EP\\EVPSC_DV\\Output.cpp",
+  "file": "D:/git_EP/EVPSC_DV/Output.cpp",
+  "output": "CMakeFiles/EP_FCC.dir/Output.cpp.obj"
+}
+]

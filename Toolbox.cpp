@@ -1091,7 +1091,7 @@ double J_intensity_pulse(double time_acc, double duty_ratio, double amplitude_J,
 // }
 
 double J_charge_discharge(double time_acc, double duty_ratio, double amplitude_A, 
-    double frequency, double tau1, double tau2, double phase1)  // 新增 phase1
+    double frequency, double tau1, double tau2, double phase1, double eps_e)  // 新增 phase1
 {
     double int_cycle;
     double real_J;
@@ -1103,14 +1103,14 @@ double J_charge_discharge(double time_acc, double duty_ratio, double amplitude_A
     const double t_in_cycle = frac_cycle * cycle_period;
     
     if(frac_cycle <= duty_ratio) {
-        real_J = amplitude_A * (1 - std::exp(-t_in_cycle / tau1));
+        real_J = amplitude_A * (1 - std::exp(-t_in_cycle / tau1));//* std::exp(eps_e);
         custom_vars[3] = real_J;
         return real_J;
     } else {
         const double t_charge_end = duty_ratio * cycle_period;
         const double J_max = amplitude_A * (1 - std::exp(-t_charge_end / tau1));
         const double t_discharge = t_in_cycle - t_charge_end;
-        real_J = J_max * std::exp(-t_discharge / tau2);
+        real_J = J_max * std::exp(-t_discharge / tau2);//*std::exp(eps_e);
         custom_vars[3] = real_J;
         return real_J;
     }

@@ -85,13 +85,13 @@ void Process::loading(Polycs::polycrystal &pcrys){
                 }
                 continue;
             }
-            
+        
             double equi_strain = calc_equivalent_value(pcrys.get_Eps_m());
             time_acc += current_step * max_timestep; //理论时间流逝
             time_real+= current_step * max_timestep*exp(equi_strain);//实际上 timeacc指的是真应变，转化为工程应变对应的time需要一个非线性关系。
 
             if (flag_emode == 1){
-                Current_intensity = J_charge_discharge(time_real, duty_ratio_J, Amplitude_J, Frequency, tau1, tau2, phase1);
+                Current_intensity = J_charge_discharge(time_real, duty_ratio_J, Amplitude_J, Frequency, tau1, tau2, phase1, equi_strain);
             }else if(flag_emode == 2){
                 Current_intensity = J_shock_sim(time_real, deformation_max, deformation_rate, Amplitude_J, shock_int, shock_fin); 
             }else if (flag_emode == 3){

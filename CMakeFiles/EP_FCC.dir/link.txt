@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\EP_FCC.dir/objects.a
+C:\Users\WuKW\minGW\mingw64\bin\ar.exe qc CMakeFiles\EP_FCC.dir/objects.a @CMakeFiles\EP_FCC.dir\objects1.rsp
+C:\Users\WuKW\minGW\mingw64\bin\g++.exe -fopenmp -O3 -Wl,--whole-archive CMakeFiles\EP_FCC.dir/objects.a -Wl,--no-whole-archive -o EP_FCC.exe -Wl,--out-implib,libEP_FCC.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\EP_FCC.dir\linkLibs.rsp
