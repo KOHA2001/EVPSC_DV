@@ -1126,7 +1126,7 @@ double J_shock_sim(double time_acc, double deformation_max, double deformation_r
         return 0;
     }
 }//This is to define a electric_shock experiment simulation. Whether use is or not must be decided by the users.
-
+//这是一个电流冲击函数。
 
 double factor(double amplitude_J, double ref){
     double fact;
